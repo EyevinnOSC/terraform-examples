@@ -14,7 +14,7 @@ This is a **general** quick guide how to use the examples. Additional details ma
 
 - Change to the directory of the example you wish to run
 - Have a look at, and edit the `\*.tfvars` file to see what variables to provide via the tfvars-file and/or environment variables. Variables that are considered sensitive should be provided via an environment variable and not via the tfvars-file.
-- Get your personal access token from [OSC App Settings](https://app.osaas.io/dashboard/settings/api)
+- Get your personal access token from [OSC App Settings](https://www.liivo.ai/connect.html)
 - Set the sensitive variables (e.g. pat, api-keys etc):
 
 ```bash
